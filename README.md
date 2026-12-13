@@ -1,7 +1,7 @@
 # Racing League Management System - RLMS
 
 
-COMP3030 Databases and Database Systems – Final Group Project – Group: maxVinStappen
+COMP3030 Databases and Database Systems - Final Group Project - Group: maxVinStappen
 
 ---
 
@@ -74,10 +74,10 @@ Access is enforced by MySQL accounts with GRANTs on tables and views, plus an ap
 |------|:-----------:|:-------:|:------------:|:-----:|
 | Results, standings, calendar | Yes | Yes | Yes | Yes |
 | Public performance stats | Yes | Yes | Yes | Yes |
-| Detailed performance (laps, pit stops, car parts) | – | All teams | Own team | Yes |
+| Detailed performance (laps, pit stops, car parts) | - | All teams | Own team | Yes |
 | Incidents and penalties | Final penalties only | Create / edit | View own team | Yes |
-| Contracts, finances, sponsors | – | – | Own team | Yes |
-| Users, roles, audit log | – | – | – | Yes |
+| Contracts, finances, sponsors | - | - | Own team | Yes |
+| Users, roles, audit log | - | - | - | Yes |
 
 
 ---
@@ -134,15 +134,15 @@ Everyone contributes to testing and documentation. Members can support each othe
 
 ## 5. Expected Project Timeline
 
-| Date (2026) | Milestone | Planned activities |
-|-------------|-----------|--------------------|
-| Dec 13 | Team registration and topic selection | Create GitHub repository, add collaborators, submit README and link |
-| Dec 14–18 | Requirements and peer review | Finalise requirements, review other teams' proposals, ask for feedback from Course Instructor and Teaching Assistants |
-| Dec 19–25 | Design document | Design ERD, 3NF normalisation, DDL scripts, indexes, task division |
-| Dec 22–26 | Implementation | Deploy schema, load sample data, views, procedures, triggers, roles and grants, web app |
-| Dec 24–27 | Testing and tuning | Constraint and role tests, generated large dataset, EXPLAIN before/after, bug fixes |
-| Dec 27 | Final submission | Report (PDF), slides (PDF), documented code on GitHub |
-| Dec 28 | Final presentation | 10–15 minute demo: CRUD, reports, admin functions; Q&A |
+| Date (2026)   | Milestone                             | Planned activities                                                                                                    |    
+|---------------|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| Dec 13        | Team registration and topic selection | Propse ideas, create GitHub repository, add collaborators, submit README and link                                     |
+| Dec 14-18     | Requirements and peer review          | Finalise requirements, review team's proposals, ask for feedback from Course Instructor and Teaching Assistants       |
+| Dec 19-25     | Design document                       | Task division; Design ERD, 3NF normalisation, DDL scripts, indexes                                                    |
+| Dec 22-26     | Implementation                        | Deploy schema, load sample data, views, procedures, triggers, roles and grants, web app                               |
+| Dec 24-27     | Testing and tuning                    | Constraint and role tests, generated large dataset, EXPLAIN before/after, bug fixes                                   |
+| Dec 27        | Final submission                      | Report (PDF), slides (PDF), documented code on GitHub                                                                 |
+| Dec 28        | Final presentation                    | 10-15 minute demo: CRUD, reports, admin functions; Q&A                                                                |
 
 ---
 
